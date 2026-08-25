@@ -1,0 +1,68 @@
+INVEENTA — VISITENKARTEN, DRUCKDATEN-INFORMATION
+================================================
+
+Auftraggeber : Inveenta S.A.
+Kontakt      : Santiago García Ruiz, santiago.garciaruiz@inveenta.com
+
+FORMAT
+------
+Endformat (beschnitten) : 85 x 55 mm, Querformat
+Datenformat (mit Anschnitt) : 91 x 61 mm
+Anschnitt / Beschnittzugabe : 3 mm umlaufend
+Sicherheitsabstand : 5.5 mm ab Endformat
+TrimBox und BleedBox sind in der PDF gesetzt.
+Keine Schnittmarken, keine Passermarken - der Anschnitt genuegt.
+
+SEITEN
+------
+Seite 1 = Vorderseite, Seite 2 = Rueckseite (4/4-farbig).
+Zusaetzlich liegen Einzeldateien je Seite bei (-Vorderseite / -Rueckseite),
+falls Ihr Workflow getrennte Dateien benoetigt.
+
+FARBE
+-----
+Die Dateien sind in RGB angelegt. Bitte mit Ihrem Standardprofil
+konvertieren - gestrichen: PSO Coated v3 bzw. ISO Coated v2 (FOGRA39/51),
+ungestrichen: PSO Uncoated v3 (FOGRA52).
+
+Wichtig: Die Karte hat vollflaechig dunkle Seiten (#080D16). Bitte als
+Tiefschwarz aufbauen (Richtwert C60 M40 Y40 K100), nicht als reines K100 -
+einfaches Schwarz wirkt auf diesen Flaechen grau und wolkig.
+
+Der Akzentton ist ein Limette-Gruen #B7DA4C. Sollte er im Vierfarbdruck zu
+stumpf ausfallen, bitte kurz Ruecksprache - ein Sonderfarbenaufbau
+(Pantone 375 C / 376 C) waere die Alternative.
+
+TECHNIK
+-------
+Schriften  : vollstaendig in Pfade konvertiert bzw. eingebettet (Untergruppe).
+Bilder     : keine Fotos; die weichen Farbverlaeufe sind mit 300 dpi gerastert.
+Transparenz: bereits reduziert.
+QR-Code    : 49 Module auf 16 mm = 0.33 mm
+             Modulgroesse. Bitte nicht skalieren - darunter wird der Code
+             unzuverlaessig lesbar.
+
+VEREDELUNG (optional, aber dafuer ist die Karte gebaut)
+------------------------------------------------------
+Beiliegend je Variante eine Datei "...-Veredelungsmaske.pdf":
+deckungsgleich zur Druckdatei, 2 Seiten, 100 % K = Veredelung, weiss = keine.
+Enthalten sind nur Wortmarke und Akzentbalken - Feintypografie bewusst nicht,
+da Registertoleranz und Mindeststrichstaerke (ca. 0,5 mm) dort keine saubere
+Kante zulassen.
+
+Empfohlen, in dieser Reihenfolge:
+1. Soft-Touch-Folie matt beidseitig + partieller UV-Glanzlack nach Maske.
+   Auf dem tiefdunklen Grund entsteht der Kontrast rein ueber Glanz - das ist
+   der Effekt, fuer den die Karte gestaltet ist.
+2. Heissfolienpraegung schwarz-matt oder Blindpraegung nach derselben Maske.
+3. Duplex/Triplex 600-800 g/m2 mit Farbschnitt in Limette (#B7DA4C).
+   Dafuer wird keine zusaetzliche Datei benoetigt, nur die Angabe der Farbe.
+
+MATERIALEMPFEHLUNG
+------------------
+400 g/m2 Naturkarton (ungestrichen), oder
+350 g/m2 mit Soft-Touch-Folie beidseitig.
+Bei den dunklen Varianten bitten wir um einen Andruck bzw. ein Musterexemplar,
+bevor die volle Auflage gedruckt wird.
+
+Rueckfragen jederzeit an santiago.garciaruiz@inveenta.com.
