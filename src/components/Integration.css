@@ -1,0 +1,222 @@
+/* "From fragmented to orchestrated" — v2 (2026-12-09). Every system feeds a line
+   into one governed record; the record is the foundation the three steps stand on. */
+.flow__label { margin-bottom: 30px; }
+
+.flow__body {
+  display: grid;
+  grid-template-columns: max-content minmax(140px, 0.55fr) minmax(0, 1.6fr);
+  align-items: end;
+  gap: 0;
+}
+
+.flow__head {
+  font-family: var(--display);
+  font-size: 1.02rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 14px;
+}
+
+.flow__tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+
+.flow__tags li {
+  align-self: center;
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 30px;
+  padding: 0 12px 0 10px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  font-size: 0.84rem;
+  color: var(--ink-dim);
+  /* scattered: each one a little out of line */
+  margin-right: calc(((var(--i) * 37) % 5) * 6px);
+  opacity: clamp(0, calc(var(--p) * 3 - var(--i) * 0.18), 1);
+}
+
+.flow__tags svg {
+  width: 15px;
+  height: 15px;
+  fill: none;
+  stroke: var(--ink-faint);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+
+.flow__lines {
+  width: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.flow__line {
+  fill: none;
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.flow__packet {
+  fill: var(--green);
+}
+
+.flow__to {
+  display: flex;
+  flex-direction: column;
+}
+
+.flow__stack {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 22px;
+  margin-top: 30px;
+}
+
+/* the ladder: a rail from the foundation up through 01 → 03, filling as it builds */
+.flow__steps {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 26px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.flow__steps::before,
+.flow__steps::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  bottom: 0;
+  width: 1px;
+}
+.flow__steps::before { top: 18px; background: var(--line-strong); }
+.flow__steps::after {
+  height: calc(clamp(0, (var(--p) - 0.35) / 0.65, 1) * (100% - 18px));
+  background: var(--green);
+}
+
+.flow__step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 50px minmax(0, 1fr);
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  opacity: clamp(0, calc((var(--p) - 0.3) * 3.6 - var(--i) * 0.45), 1);
+}
+.flow__step::before {
+  content: "";
+  position: absolute;
+  left: -24px;
+  top: 25px;
+  width: 7px;
+  height: 7px;
+  background: var(--void);
+  border: 1px solid var(--green);
+}
+
+.flow__n {
+  font-family: var(--display);
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--green);
+}
+
+.flow__step-title {
+  font-family: var(--display);
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.flow__step-note {
+  margin-top: 4px;
+  font-size: 0.93rem;
+  line-height: 1.45;
+  color: var(--ink-dim);
+}
+
+.flow__verbs {
+  margin-top: 7px;
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+/* AI agents: a bracket spanning all three steps, label running down it */
+.flow__agents {
+  position: relative;
+  margin: 10px 0 10px 14px;
+  border: 1px solid var(--line-strong);
+  border-left: 0;
+  opacity: clamp(0, calc((var(--p) - 0.8) * 5), 1);
+}
+.flow__agents span {
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  margin-bottom: 8px;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  color: var(--ink-dim);
+}
+
+/* the foundation everything feeds into */
+.flow__record {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 16px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-left: 2px solid var(--green);
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink);
+  opacity: clamp(0, calc(var(--p) * 2.4 - 0.5), 1);
+}
+.flow__record i {
+  width: 8px;
+  height: 8px;
+  background: var(--green);
+  flex: none;
+}
+
+.flow__foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.flow__note {
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+  max-width: 34ch;
+}
+.flow__caption {
+  font-family: var(--display);
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+
+@media (max-width: 960px) {
+  .flow__body { grid-template-columns: 1fr; gap: 20px; }
+  .flow__lines { display: none; }
+  .flow__tags { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 40px !important; }
+  .flow__tags li { margin-right: 0; justify-self: start; }
+  .flow__foot { flex-direction: column; gap: 10px; }
+}

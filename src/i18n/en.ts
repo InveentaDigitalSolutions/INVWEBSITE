@@ -26,7 +26,7 @@ const en: SiteContent = {
       emphasis: "as one.",
     },
     integration: {
-      eyebrow: "From fragmented to orchestrated",
+      eyebrow: "From fragmented to autonomous",
       fromLabel: "What you run today",
       fragmented: [
         "ERP",
@@ -37,13 +37,16 @@ const en: SiteContent = {
         "Email",
         "Paper forms",
       ],
+      fromNote: "Seven places, re-keyed by hand, none of them talking.",
+      record: "One source of truth",
+      agents: "AI agents at every level",
       hub: "AI / Agents",
       layers: [
-        { label: "Optimized", items: ["Monitor", "Forecast", "Decide"] },
-        { label: "Automated", items: ["Route", "Approve", "Notify"] },
-        { label: "Digitalized", items: ["Capture", "Model", "Govern"] },
+        { label: "Data Autonomy", items: ["Automate", "Act", "Learn"], note: "Routine steps run on their own and agents act within your rules — people decide only the exceptions." },
+        { label: "Intelligence", items: ["Read", "Forecast", "Recommend"], note: "AI reads, forecasts and recommends — every decision backed by your own data." },
+        { label: "Governed", items: ["Capture", "Connect", "Control"], note: "Every system feeds one governed source of truth — auditable, and nothing re-keyed by hand." },
       ],
-      caption: "One flow. One record. Agents on top of it.",
+      caption: "One source of truth. One flow. Agents at every level.",
     },
     shift: {
       eyebrow: "The shift, in numbers",
@@ -63,8 +66,8 @@ const en: SiteContent = {
 
 
   shiftSection: {
-    eyebrow: "The shift",
-    h2: "An enormous shift — and a failure rate to match.",
+    eyebrow: "The horizon",
+    h2: "AI is moving faster than the operations built to use it.",
     prev: "Previous",
     next: "Next",
     panels: [
@@ -72,34 +75,41 @@ const en: SiteContent = {
         id: "wave",
         eyebrow: "The wave",
         prefix: "",
+        value: 60,
+        decimals: 0,
+        suffix: "%",
+        statement: "of enterprises will run most of their business processes AI-first by 2029 — up from 13% in 2026.",
+        note: "Source: IDC FutureScape 2027",
+      },
+      {
+        id: "pace",
+        eyebrow: "The pace",
+        prefix: "",
+        value: 110,
+        decimals: 0,
+        suffix: " days",
+        statement: "is all it takes for the length of work AI can complete on its own to double — multi-day tasks by 2027.",
+        note: "Source: METR, Q4 2026 capability update",
+      },
+      {
+        id: "scale",
+        eyebrow: "The scale",
+        prefix: "",
+        value: 10,
+        decimals: 0,
+        suffix: " billion",
+        statement: "autonomous AI agents will be at work by 2030 — created by people, companies and governments alike.",
+        note: "Source: Gartner, Strategic Predictions, 2026",
+      },
+      {
+        id: "risk",
+        eyebrow: "The risk",
+        prefix: "",
         value: 40,
         decimals: 0,
         suffix: "%",
-        statement:
-          "of enterprise applications will embed AI agents by the end of 2026 — up from under 5% today.",
-        note: "Six in ten organisations expect agents in production within two years.",
-      },
-      {
-        id: "reality",
-        eyebrow: "The reality",
-        prefix: "",
-        value: 95,
-        decimals: 0,
-        suffix: "%",
-        statement:
-          "of AI pilots return nothing. The failure is in the implementation, not in the model.",
-        note: "Demand for the people who can implement it outstrips supply three to one.",
-      },
-      {
-        id: "stake",
-        eyebrow: "What is at stake",
-        prefix: "US$",
-        value: 4.4,
-        decimals: 1,
-        suffix: " trillion",
-        statement:
-          "a year in value from generative AI — available to whoever can actually put it into production.",
-        note: "The model is the visible tip. What decides the outcome is the data, the governance and the people underneath it.",
+        statement: "of enterprises will demote or switch off their AI agents — because governance gaps only surface after incidents in production.",
+        note: "Source: Gartner, 2026",
       },
     ],
   },
@@ -291,6 +301,51 @@ const en: SiteContent = {
         "Plan-versus-actual visibility once the period runs",
       ],
     },
+    {
+      id: "documents",
+      icon: "scan",
+      image: "cap-documents",
+      title: "Document Intelligence",
+      short: "Forms, letters and scans read, checked and ready to process.",
+      detail: "Orders, invoices, statements of work and instructions that still arrive as scans, faxes and PDFs are read field by field, checked against the rules that apply to each sender, and put in front of a reviewer with the original page alongside. Every value is tied to the line it came from, so nothing is accepted that the document does not actually say — and people review only what the system is unsure of.",
+      experience: [
+        "Field extraction from scanned, faxed and digital documents",
+        "Every value traced to its source line; unsupported values held for review",
+        "Rule checks per sender and template before anything is processed",
+        "Accuracy measured against a test set, never estimated",
+        "Review screen with the original page beside the extracted fields",
+      ],
+    },
+    {
+      id: "correspondence",
+      icon: "mail",
+      image: "cap-correspondence",
+      title: "Correspondence & Case Handling",
+      short: "Incoming client mail sorted into cases, routed, and answered from approved text.",
+      detail: "Written requests from clients and intermediaries are classified against your own rulebook, linked to the case they belong to, and sent down the right path — answer, open a case, forward or discard. Simple requests receive a reply drafted from your approved text blocks; complex ones arrive with similar past cases and a sourced draft. The clerk decides, the system prepares, and every correction makes the next decision better.",
+      experience: [
+        "Classification against the organisation's own rulebook, with confidence and the rule cited",
+        "Requests grouped into cases, reminders attached to the open one",
+        "Replies drafted from approved text blocks, released by a clerk",
+        "Complex cases prepared with similar precedents and a sourced draft",
+        "Corrections fed back; time and usage measured per case",
+      ],
+    },
+    {
+      id: "farm",
+      icon: "globe",
+      image: "cap-farm",
+      title: "Farm & Nursery Operations",
+      short: "Fields, crops and export orders in one digital model of the operation.",
+      detail: "A digital model of the growing operation — houses, beds and rows, varieties, seasons and grades — tied to production, pricing and export orders, so planning, availability and shipping read from the same record. Built for teams who work on a phone in the field as much as at a desk.",
+      experience: [
+        "Digital map of houses, beds and rows, down to the single planting position",
+        "Variety catalogue with seasons, grades and pricing",
+        "Production, availability and export orders on one data model",
+        "Phone-first app for field teams",
+        "Customer-facing catalogue fed from the same product data",
+      ],
+    },
   ],
 
   stages: [
@@ -308,7 +363,7 @@ const en: SiteContent = {
       short: "One model across the systems you already run. Nothing gets ripped out.",
       detail:
         "Your systems stay as they are. We add the layer that makes them speak one language — one data model, one time base, one version of the truth — so a process crossing five systems can finally be seen, measured and governed end to end. This is where the estate stops fragmenting and starts compounding.",
-      solutions: ["transport", "software", "approval", "pmi", "cost"],
+      solutions: ["transport", "software", "approval", "pmi", "cost", "farm"],
     },
     {
       id: "autonomize",
@@ -316,7 +371,7 @@ const en: SiteContent = {
       short: "Agents that decide, act, and feed the result back into the next cycle.",
       detail:
         "Once data is clean, connected and governed, software can do more than report it. Agents watch the process, decide inside the rules they are given, act, and return the outcome so the following cycle starts better informed than the last. That closed loop is what turns a system of record into an operation that improves itself.",
-      solutions: ["supplier", "monitoring", "telemetry", "planning"],
+      solutions: ["documents", "correspondence", "supplier", "monitoring", "telemetry", "planning"],
     },
   ],
 
@@ -379,6 +434,8 @@ const en: SiteContent = {
         "Agents scoped to enterprise data and processes",
         "Integrations across document stores, databases and cloud services",
         "Measurable reduction in manual effort",
+        "Document extraction with every value traced to its source line",
+        "Case classification against an organisation's own rulebook",
       ],
     },    {
       id: "cap-bi",
@@ -468,6 +525,8 @@ const en: SiteContent = {
         "Environment, connection and release governance",
         "Audit trails and data-handling controls",
         "Solution and environment-variable management",
+        "Automated regression testing — every fix retested before release",
+        "AI model chosen per task, with usage and accuracy measured per task",
       ],
     },
   ],
@@ -518,20 +577,44 @@ const en: SiteContent = {
     {
       slug: "finance",
       image: "finance",
-      name: "Finance & Controlling",
-      body: "Controlling, reporting and cost-transparency tools that stand up to commercial scrutiny.",
-      intro:
-        "Controlling and commercial teams need numbers they can defend. We build the cost-transparency, monitoring and reporting tools that replace black-box spreadsheets with transparent, governed figures.",
+      name: "Finance & Banking",
+      body: "Controlling, reporting and banking operations that stand up to commercial and regulatory scrutiny.",
+      intro: "Controlling teams need numbers they can defend; banking operations need every instruction handled correctly and on time. We build the cost-transparency and reporting tools that replace black-box spreadsheets — and the document and correspondence systems that take paper, fax and manual sorting out of the back office.",
       challenges: [
         "Cost transparency and TCO across the business",
-        "Monthly look-back instead of live signals",
         "Spreadsheet-bound, black-box calculations",
-        "Governance and access under review",
+        "Instructions still arriving by post, fax and email",
+        "High volumes of written requests, sorted and answered by hand",
+        "Governance and access under regulatory review",
       ],
-      approach:
-        "We replace the black-box spreadsheet with documented, governed cost and controlling models — every driver and assumption made explicit — then surface them through reporting that turns a monthly look-back into a live, defensible signal.",
-      stat: { value: "0", label: "Black-box spreadsheets left behind" },
-      solutions: ["pmi", "monitoring", "cost", "project", "ticketing"],
+      approach: "We replace the black-box spreadsheet with documented, governed models, and the manual back office with systems that read, check and route every instruction and request — each decision traceable to its source and its rule, and every exception left with the people accountable for it.",
+      stat: { value: "100%", label: "Of extracted values traced to their source" },
+      solutions: ["documents", "correspondence", "monitoring", "cost", "pmi", "project"],
+      cases: [
+        {
+          title: "Custody transfer instructions, from paper to processing",
+          context: "A private bank receives securities transfer and order instructions by post and fax — each custodian bank with its own form and its own required fields.",
+          built: [
+            "Scans and faxes read field by field, every value tied to its source line",
+            "Required fields and rules checked against each bank's template",
+            "Review app with the original page beside the extracted instruction",
+            "Accuracy measured on a test set before any figure is quoted",
+          ],
+          outcome: "Clerks check the exceptions instead of re-keying every instruction.",
+        },
+        {
+          title: "Written client requests, handled as cases",
+          context: "A bank's back office receives written requests from clients and intermediaries — address changes, complaints, orders, questions — today sorted by hand and answered from a library of text blocks.",
+          built: [
+            "Each request classified against the bank's own rulebook, with confidence and the rule cited",
+            "Requests grouped into cases, reminders attached to the open one",
+            "Simple cases answered from approved text blocks in one step",
+            "Complex cases prepared with similar precedents and a sourced draft",
+            "Time and usage recorded per case",
+          ],
+          outcome: "The unit of work becomes the case, not the email — and every decision stays with the clerk.",
+        },
+      ],
     },
     {
       slug: "manufacturing",
@@ -550,6 +633,36 @@ const en: SiteContent = {
         "We connect the shop floor to the office — mobile inspection and quality capture that replaces paper, feeding the same models that drive controlling — and design for adoption first, so the people on the floor actually want to use it.",
       stat: { value: "3×", label: "Faster from floor data to decision" },
       solutions: ["quality", "project", "monitoring", "cost"],
+    },
+    {
+      slug: "agriculture",
+      image: "agriculture",
+      name: "Agriculture & Agribusiness",
+      body: "Growing, processing and export operations on one digital record — from the field to the shipment.",
+      intro: "Agricultural businesses run on seasons, living stock and narrow export windows — and too often on spreadsheets and messages. We build the digital model of the operation, so planning, availability and shipping read from the same record, in the field and in the office.",
+      challenges: [
+        "Production tracked on paper, in spreadsheets and in chat",
+        "Availability that sales cannot see in time",
+        "Export orders, grades and documents handled by hand",
+        "Teams in the field with a phone, not a desk",
+      ],
+      approach: "We model the operation as it physically is — every house, bed and row — tie production and grading to it, and build the order and export flow on the same data, with a phone-first app for the people in the field.",
+      stat: { value: "1", label: "Record from planting to export shipment" },
+      solutions: ["farm", "planning", "monitoring", "telemetry", "documents"],
+      cases: [
+        {
+          title: "A digital nursery for an export grower",
+          context: "An ornamental-plant nursery exporting cuttings ran production, pricing and orders across spreadsheets and messages.",
+          built: [
+            "Digital model of every shadehouse, bed and post line, with a 3D view",
+            "Variety catalogue with seasons, grades and pricing",
+            "Production, accounting and export orders on one data model",
+            "Phone-first app for the field team",
+            "Customer website whose catalogue is fed from the same product data",
+          ],
+          outcome: "One record, from the bed to the buyer.",
+        },
+      ],
     },
   ],
 
@@ -580,7 +693,7 @@ const en: SiteContent = {
     eyebrow: "About",
     h2: "One partner for the whole build.",
     p1: "Inveenta is a senior engineering practice that pairs solution architecture, hands-on development and business analysis in one place — the people who run discovery also write the code. We design systems that hold up under real data and real scrutiny, and stay close while they grow.",
-    p2: "Delivery is built for regulated, enterprise environments — automotive, logistics and finance — and stays in one pair of hands from the first question to the final handover.",
+    p2: "Delivery is built for regulated, enterprise environments — automotive, logistics, finance and banking — and for agriculture, and stays in one pair of hands from the first question to the final handover.",
     points: [
       "Architecture, development and analysis in one team",
       "Built for regulated, enterprise-grade delivery",
@@ -598,7 +711,7 @@ const en: SiteContent = {
       {
         step: "01",
         title: "Discovery",
-        body: "Structured sessions with business and technical stakeholders to pin down scope, data sources and success criteria — before committing to an architecture.",
+        body: "Structured sessions with business and technical stakeholders to pin down scope, data sources and success criteria — before committing to an architecture. Where it helps, we walk the site with you and turn the walk-through into an operational twin — the processes, value streams and pain points on one map, agreed before the build starts.",
       },
       {
         step: "02",
@@ -741,6 +854,10 @@ const en: SiteContent = {
     note: "See all solutions",
     seeAll: "See all solutions",
     tellUs: "tell us what you're trying to solve",
+    casesEyebrow: "Selected work",
+    casesH2: "What we have built in {name}.",
+    casesBuilt: "What we built",
+    casesNote: "Clients are not named. We are glad to go into detail in conversation.",
   },
 
   seo: {

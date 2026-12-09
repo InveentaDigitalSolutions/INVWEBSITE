@@ -28,7 +28,7 @@ const es: SiteContent = {
       emphasis: "actúen como uno solo.",
     },
     integration: {
-      eyebrow: "De fragmentado a orquestado",
+      eyebrow: "De fragmentado a autónomo",
       fromLabel: "Lo que se usa hoy",
       fragmented: [
         "ERP",
@@ -39,13 +39,16 @@ const es: SiteContent = {
         "Correo",
         "Formularios en papel",
       ],
+      fromNote: "Siete lugares, datos tecleados a mano, ninguno conectado.",
+      record: "Una única fuente de verdad",
+      agents: "Agentes de IA en cada nivel",
       hub: "IA / Agentes",
       layers: [
-        { label: "Optimizado", items: ["Monitorizar", "Prever", "Decidir"] },
-        { label: "Automatizado", items: ["Enrutar", "Aprobar", "Notificar"] },
-        { label: "Digitalizado", items: ["Capturar", "Modelar", "Gobernar"] },
+        { label: "Data Autonomy", items: ["Automatizar", "Actuar", "Aprender"], note: "Los pasos rutinarios avanzan solos y los agentes actúan dentro de sus reglas — las personas solo deciden las excepciones." },
+        { label: "Inteligencia", items: ["Leer", "Prever", "Recomendar"], note: "La IA lee, prevé y recomienda — cada decisión respaldada por sus propios datos." },
+        { label: "Gobernado", items: ["Capturar", "Conectar", "Controlar"], note: "Cada sistema alimenta una única fuente de verdad gobernada — auditable, y nada se vuelve a teclear a mano." },
       ],
-      caption: "Un flujo. Un registro. Agentes por encima.",
+      caption: "Una fuente de verdad. Un flujo. Agentes en cada nivel.",
     },
     shift: {
       eyebrow: "El cambio, en cifras",
@@ -65,8 +68,8 @@ const es: SiteContent = {
 
 
   shiftSection: {
-    eyebrow: "El cambio",
-    h2: "Un cambio enorme — y una tasa de fracaso a la altura.",
+    eyebrow: "El horizonte",
+    h2: "La IA avanza más rápido que las operaciones preparadas para usarla.",
     prev: "Anterior",
     next: "Siguiente",
     panels: [
@@ -74,34 +77,41 @@ const es: SiteContent = {
         id: "wave",
         eyebrow: "La ola",
         prefix: "",
+        value: 60,
+        decimals: 0,
+        suffix: " %",
+        statement: "de las empresas operará la mayoría de sus procesos de negocio con IA primero en 2029, frente al 13 % en 2026.",
+        note: "Fuente: IDC FutureScape 2027",
+      },
+      {
+        id: "pace",
+        eyebrow: "El ritmo",
+        prefix: "",
+        value: 110,
+        decimals: 0,
+        suffix: " días",
+        statement: "bastan para que se duplique la duración del trabajo que la IA puede completar por sí sola — tareas de varios días en 2027.",
+        note: "Fuente: METR, Q4 2026 capability update",
+      },
+      {
+        id: "scale",
+        eyebrow: "La escala",
+        prefix: "",
+        value: 10,
+        decimals: 0,
+        suffix: " mil millones",
+        statement: "de agentes de IA autónomos estarán en funcionamiento en 2030, creados por personas, empresas y gobiernos.",
+        note: "Fuente: Gartner, Strategic Predictions, 2026",
+      },
+      {
+        id: "risk",
+        eyebrow: "El riesgo",
+        prefix: "",
         value: 40,
         decimals: 0,
-        suffix: "%",
-        statement:
-          "de las aplicaciones empresariales incorporarán agentes de IA a finales de 2026 — hoy son menos del 5%.",
-        note: "Seis de cada diez organizaciones esperan tener agentes en producción en dos años.",
-      },
-      {
-        id: "reality",
-        eyebrow: "La realidad",
-        prefix: "",
-        value: 95,
-        decimals: 0,
-        suffix: "%",
-        statement:
-          "de los pilotos de IA no dan retorno. El fallo está en la implementación, no en el modelo.",
-        note: "La demanda de quienes saben implementarla triplica la oferta disponible.",
-      },
-      {
-        id: "stake",
-        eyebrow: "Lo que está en juego",
-        prefix: "US$",
-        value: 4.4,
-        decimals: 1,
-        suffix: " billones",
-        statement:
-          "al año en valor de la IA generativa — para quien sepa llevarla de verdad a producción.",
-        note: "El modelo es solo la punta visible. Lo que decide el resultado son los datos, la gobernanza y las personas que hay debajo.",
+        suffix: " %",
+        statement: "de las empresas degradará o apagará sus agentes de IA, porque las carencias de gobernanza solo aparecen tras incidentes en producción.",
+        note: "Fuente: Gartner, 2026",
       },
     ],
   },
@@ -293,6 +303,51 @@ const es: SiteContent = {
         "Visibilidad de plan frente a real una vez que el periodo avanza",
       ],
     },
+    {
+      id: "documents",
+      icon: "scan",
+      image: "cap-documents",
+      title: "Inteligencia documental",
+      short: "Formularios, cartas y escaneos leídos, verificados y listos para procesar.",
+      detail: "Órdenes, facturas, pliegos de servicios e instrucciones que aún llegan como escaneo, fax o PDF se leen campo a campo, se verifican contra las reglas de cada remitente y se presentan a un revisor con la página original al lado. Cada valor queda ligado a la línea de la que procede: no se acepta nada que el documento no diga realmente, y las personas revisan solo lo que el sistema no tiene claro.",
+      experience: [
+        "Extracción de campos de documentos escaneados, enviados por fax y digitales",
+        "Cada valor trazado hasta su línea de origen; los no respaldados pasan a revisión",
+        "Verificación de reglas por remitente y plantilla antes de procesar nada",
+        "Precisión medida sobre un conjunto de prueba, nunca estimada",
+        "Pantalla de revisión con la página original junto a los campos extraídos",
+      ],
+    },
+    {
+      id: "correspondence",
+      icon: "mail",
+      image: "cap-correspondence",
+      title: "Correspondencia y gestión de casos",
+      short: "Correo de clientes clasificado en casos, enrutado y respondido con textos aprobados.",
+      detail: "Las solicitudes escritas de clientes e intermediarios se clasifican según su propio reglamento, se vinculan al caso al que pertenecen y se envían por la vía correcta: responder, abrir un caso, reenviar o descartar. Las solicitudes simples reciben un borrador de respuesta a partir de sus bloques de texto aprobados; las complejas llegan con casos anteriores similares y un borrador con fuentes. El gestor decide, el sistema prepara, y cada corrección mejora la siguiente decisión.",
+      experience: [
+        "Clasificación según el reglamento propio de la organización, con confianza y la regla citada",
+        "Solicitudes agrupadas en casos, recordatorios unidos al caso abierto",
+        "Respuestas a partir de bloques de texto aprobados, liberadas por un gestor",
+        "Casos complejos preparados con precedentes similares y un borrador con fuentes",
+        "Correcciones retroalimentadas; tiempo y consumo medidos por caso",
+      ],
+    },
+    {
+      id: "farm",
+      icon: "globe",
+      image: "cap-farm",
+      title: "Operaciones agrícolas y de vivero",
+      short: "Campos, cultivos y pedidos de exportación en un modelo digital de la operación.",
+      detail: "Un modelo digital de la operación de cultivo — casas, camas e hileras, variedades, temporadas y calibres — vinculado a producción, precios y pedidos de exportación, para que planificación, disponibilidad y envíos lean del mismo registro. Pensado para equipos que trabajan tanto con el móvil en el campo como en el escritorio.",
+      experience: [
+        "Mapa digital de casas, camas e hileras, hasta la posición de siembra individual",
+        "Catálogo de variedades con temporadas, calibres y precios",
+        "Producción, disponibilidad y pedidos de exportación en un solo modelo de datos",
+        "App pensada para el móvil para los equipos de campo",
+        "Catálogo para clientes alimentado por los mismos datos de producto",
+      ],
+    },
   ],
 
   stages: [
@@ -310,7 +365,7 @@ const es: SiteContent = {
       short: "Un modelo sobre los sistemas que ya utiliza. No se arranca nada.",
       detail:
         "Sus sistemas se quedan como están. Añadimos la capa que los hace hablar un mismo idioma — un modelo de datos, una base temporal, una sola versión de la verdad — para que un proceso que atraviesa cinco sistemas se pueda ver, medir y gobernar de principio a fin. Aquí el panorama deja de fragmentarse y empieza a sumar.",
-      solutions: ["transport", "software", "approval", "pmi", "cost"],
+      solutions: ["transport", "software", "approval", "pmi", "cost", "farm"],
     },
     {
       id: "autonomize",
@@ -318,7 +373,7 @@ const es: SiteContent = {
       short: "Agentes que deciden, actúan y devuelven el resultado al siguiente ciclo.",
       detail:
         "Cuando los datos están limpios, conectados y gobernados, el software puede hacer algo más que informar. Los agentes vigilan el proceso, deciden dentro de las reglas que reciben, actúan y devuelven el resultado, de modo que el ciclo siguiente arranca mejor informado que el anterior. Ese ciclo cerrado es lo que convierte un sistema de registro en una operación que se mejora a sí misma.",
-      solutions: ["supplier", "monitoring", "telemetry", "planning"],
+      solutions: ["documents", "correspondence", "supplier", "monitoring", "telemetry", "planning"],
     },
   ],
 
@@ -381,6 +436,8 @@ const es: SiteContent = {
         "Agentes acotados a datos y procesos empresariales",
         "Integraciones entre repositorios documentales, bases de datos y servicios cloud",
         "Reducción medible del esfuerzo manual",
+        "Extracción documental con cada valor trazado hasta su línea de origen",
+        "Clasificación de casos según el reglamento propio de una organización",
       ],
     },    {
       id: "cap-bi",
@@ -470,6 +527,8 @@ const es: SiteContent = {
         "Gobernanza de entornos, conexiones y releases",
         "Pistas de auditoría y controles de tratamiento de datos",
         "Gestión de soluciones y variables de entorno",
+        "Pruebas de regresión automatizadas — cada corrección se vuelve a probar antes de publicar",
+        "Modelo de IA elegido por tarea, con consumo y precisión medidos por tarea",
       ],
     },
   ],
@@ -520,20 +579,44 @@ const es: SiteContent = {
     {
       slug: "finance",
       image: "finance",
-      name: "Finanzas & Control",
-      body: "Herramientas de control, reporting y transparencia de costes que resisten el escrutinio comercial.",
-      intro:
-        "Los equipos de control y comerciales necesitan cifras que puedan defender. Construimos las herramientas de transparencia de costes, monitoreo y reporting que sustituyen las hojas de cálculo opacas por cifras transparentes y gobernadas.",
+      name: "Finanzas y banca",
+      body: "Control, reporting y operaciones bancarias que resisten el escrutinio comercial y regulatorio.",
+      intro: "Los equipos de control necesitan cifras que puedan defender; las operaciones bancarias necesitan cada instrucción tramitada correctamente y a tiempo. Construimos las herramientas de transparencia de costes y reporting que sustituyen las hojas de cálculo opacas, y los sistemas documentales y de correspondencia que sacan el papel, el fax y la clasificación manual del back office.",
       challenges: [
         "Transparencia de costes y TCO en todo el negocio",
-        "Mirada mensual hacia atrás en lugar de señales en vivo",
         "Cálculos opacos atados a hojas de cálculo",
-        "Gobernanza y acceso bajo revisión",
+        "Instrucciones que aún llegan por correo postal, fax y email",
+        "Grandes volúmenes de solicitudes escritas, clasificadas y respondidas a mano",
+        "Gobernanza y acceso bajo revisión regulatoria",
       ],
-      approach:
-        "Sustituimos la hoja de cálculo opaca por modelos de coste y control documentados y gobernados — cada generador y supuesto explícito — y los mostramos a través de un reporting que convierte la mirada mensual hacia atrás en una señal viva y defendible.",
-      stat: { value: "0", label: "Hojas de cálculo opacas dejadas atrás" },
-      solutions: ["pmi", "monitoring", "cost", "project", "ticketing"],
+      approach: "Sustituimos la hoja de cálculo opaca por modelos documentados y gobernados, y el back office manual por sistemas que leen, verifican y enrutan cada instrucción y solicitud — cada decisión trazable hasta su fuente y su regla, y cada excepción en manos de quien responde por ella.",
+      stat: { value: "100%", label: "De los valores extraídos trazados hasta su fuente" },
+      solutions: ["documents", "correspondence", "monitoring", "cost", "pmi", "project"],
+      cases: [
+        {
+          title: "Traspasos de valores, del papel al procesamiento",
+          context: "Un banco privado recibe instrucciones de traspaso y órdenes de valores por correo postal y fax — cada banco depositario con su propio formulario y sus propios campos obligatorios.",
+          built: [
+            "Escaneos y faxes leídos campo a campo, cada valor ligado a su línea de origen",
+            "Campos obligatorios y reglas verificados contra la plantilla de cada banco",
+            "App de revisión con la página original junto a la instrucción extraída",
+            "Precisión medida sobre un conjunto de prueba antes de citar ninguna cifra",
+          ],
+          outcome: "Los gestores revisan las excepciones en lugar de teclear cada instrucción.",
+        },
+        {
+          title: "Solicitudes escritas de clientes, gestionadas como casos",
+          context: "El back office de un banco recibe solicitudes escritas de clientes e intermediarios — cambios de dirección, reclamaciones, órdenes, consultas — hoy clasificadas a mano y respondidas con una biblioteca de bloques de texto.",
+          built: [
+            "Cada solicitud clasificada según el reglamento propio del banco, con confianza y la regla citada",
+            "Solicitudes agrupadas en casos, recordatorios unidos al caso abierto",
+            "Casos simples respondidos en un paso con bloques de texto aprobados",
+            "Casos complejos preparados con precedentes similares y un borrador con fuentes",
+            "Tiempo y consumo registrados por caso",
+          ],
+          outcome: "La unidad de trabajo pasa a ser el caso, no el email — y cada decisión queda en manos del gestor.",
+        },
+      ],
     },
     {
       slug: "manufacturing",
@@ -552,6 +635,36 @@ const es: SiteContent = {
         "Conectamos la planta con la oficina — inspección móvil y captura de calidad que sustituye el papel y alimenta los mismos modelos que impulsan el control — y diseñamos primero para la adopción, para que la gente de planta realmente quiera usarla.",
       stat: { value: "3×", label: "Más rápido del dato de planta a la decisión" },
       solutions: ["quality", "project", "monitoring", "cost"],
+    },
+    {
+      slug: "agriculture",
+      image: "agriculture",
+      name: "Agricultura y agronegocios",
+      body: "Cultivo, procesamiento y exportación sobre un solo registro digital — del campo al envío.",
+      intro: "Las empresas agrícolas viven de temporadas, de material vivo y de ventanas de exportación estrechas — y con demasiada frecuencia, de hojas de cálculo y mensajes. Construimos el modelo digital de la operación, para que planificación, disponibilidad y envíos lean del mismo registro, en el campo y en la oficina.",
+      challenges: [
+        "Producción registrada en papel, en hojas de cálculo y en el chat",
+        "Disponibilidad que ventas no ve a tiempo",
+        "Pedidos de exportación, calibres y documentos gestionados a mano",
+        "Equipos en el campo con un móvil, no con un escritorio",
+      ],
+      approach: "Modelamos la operación tal como es físicamente — cada casa, cama e hilera —, vinculamos a ella la producción y la clasificación, y construimos el flujo de pedidos y exportación sobre los mismos datos, con una app pensada para el móvil para quienes están en el campo.",
+      stat: { value: "1", label: "Registro desde la siembra hasta el envío de exportación" },
+      solutions: ["farm", "planning", "monitoring", "telemetry", "documents"],
+      cases: [
+        {
+          title: "Un vivero digital para un productor exportador",
+          context: "Un vivero de plantas ornamentales que exporta esquejes gestionaba producción, precios y pedidos entre hojas de cálculo y mensajes.",
+          built: [
+            "Modelo digital de cada casa de sombra, cama y línea de postes, con vista 3D",
+            "Catálogo de variedades con temporadas, calibres y precios",
+            "Producción, contabilidad y pedidos de exportación en un solo modelo de datos",
+            "App pensada para el móvil para el equipo de campo",
+            "Sitio web para clientes cuyo catálogo se alimenta de los mismos datos de producto",
+          ],
+          outcome: "Un solo registro, de la cama al comprador.",
+        },
+      ],
     },
   ],
 
@@ -582,7 +695,7 @@ const es: SiteContent = {
     eyebrow: "Nosotros",
     h2: "Un solo socio para todo el proyecto.",
     p1: "Inveenta es una práctica de ingeniería sénior que combina arquitectura de soluciones, desarrollo práctico y análisis de negocio en un mismo lugar — quienes dirigen la discovery también escriben el código. Diseñamos sistemas que resisten datos reales y escrutinio real, y permanecemos cerca mientras crecen.",
-    p2: "La entrega está construida para entornos empresariales regulados — automoción, logística y finanzas — y permanece en unas mismas manos, desde la primera pregunta hasta el traspaso final.",
+    p2: "La entrega está construida para entornos empresariales regulados — automoción, logística, finanzas y banca — y para la agricultura, y permanece en unas mismas manos, desde la primera pregunta hasta el traspaso final.",
     points: [
       "Arquitectura, desarrollo y análisis en un solo equipo",
       "Construido para entrega regulada de nivel empresarial",
@@ -600,7 +713,7 @@ const es: SiteContent = {
       {
         step: "01",
         title: "Discovery",
-        body: "Sesiones estructuradas con interlocutores de negocio y técnicos para fijar alcance, fuentes de datos y criterios de éxito — antes de comprometernos con una arquitectura.",
+        body: "Sesiones estructuradas con interlocutores de negocio y técnicos para fijar alcance, fuentes de datos y criterios de éxito — antes de comprometernos con una arquitectura. Cuando ayuda, recorremos el sitio con usted y convertimos el recorrido en un gemelo operativo — procesos, flujos de valor y puntos de dolor en un mismo mapa, acordado antes de empezar a construir.",
       },
       {
         step: "02",
@@ -743,6 +856,10 @@ const es: SiteContent = {
     note: "Ver todas las soluciones",
     seeAll: "Ver todas las soluciones",
     tellUs: "díganos qué quiere resolver",
+    casesEyebrow: "Trabajo seleccionado",
+    casesH2: "Lo que hemos construido en {name}.",
+    casesBuilt: "Lo que construimos",
+    casesNote: "No nombramos a nuestros clientes. Con gusto entramos en detalle en una conversación.",
   },
 
   seo: {

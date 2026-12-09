@@ -3,6 +3,7 @@ import { useC } from "../i18n/LocaleContext";
 import { useScenePlay, clamp, media } from "../useScenePlay";
 import { useInView } from "../useInView";
 import type { SiteContent } from "../i18n/types";
+import { asset } from "../asset";
 
 type PanelData = SiteContent["shiftSection"]["panels"][number];
 
@@ -87,6 +88,10 @@ export default function TheShift() {
           <div className={`shiftsec__panel${i === index ? " is-on" : ""}`} key={panel.id}>
             <div className="shiftsec__inner">
               <Stat panel={panel} on={i === index} />
+              {/* one aerial per fact, in the industry-image grade */}
+              <span className="photo shiftsec__photo" aria-hidden="true">
+                <img src={asset(`img/shift-${panel.id}.jpg`)} alt="" loading="lazy" />
+              </span>
             </div>
           </div>
         ))}
@@ -134,7 +139,7 @@ function Stat({ panel, on }: { panel: PanelData; on: boolean }) {
     <div className={`stat stat--${panel.id}`}>
       <p className="film__eyebrow">{panel.eyebrow}</p>
 
-      <Visual id={panel.id} p={p} />
+      <Visual id={panel.id} value={panel.value} p={p} />
 
       <p className="stat__figure">
         {panel.prefix}
@@ -149,9 +154,17 @@ function Stat({ panel, on }: { panel: PanelData; on: boolean }) {
 
 /** A different reading of the same idea per panel — repeating the grid three
     times would make three distinct facts look like one chart. */
-function Visual({ id, p }: { id: string; p: number }) {
+/* Sources (2026) — verify against the originals before publishing:
+   wave  IDC FutureScape 2027 (Oct 2026): 60% of enterprises run most business processes
+         AI-first by 2029, up from 13% in 2026.
+   pace  METR Q4 2026 capability update (20 Nov 2026): 50% time horizon doubles every
+         ~3.6 months (~110 days).
+   scale Gartner Strategic Predictions (Sept 2026): >10 billion autonomous agents by 2030.
+   risk  Gartner (May 2026): 40% of enterprises will demote or decommission AI agents
+         over governance gaps found after production incidents. */
+function Visual({ id, value, p }: { id: string; value: number; p: number }) {
   if (id === "wave") {
-    const lit = Math.round(40 * p);
+    const lit = Math.round(Math.min(100, value) * p);
     return (
       <div className="stat__grid" aria-hidden="true">
         {Array.from({ length: 100 }, (_, i) => (
@@ -161,12 +174,24 @@ function Visual({ id, p }: { id: string; p: number }) {
     );
   }
 
-  if (id === "reality") {
-    /* one in twenty returns anything — the single lit cell is the point */
+  if (id === "pace") {
+    /* each bar twice the one before: the doubling, drawn */
+    return (
+      <div className="stat__doubling" aria-hidden="true">
+        {[1, 2, 4, 8, 16, 32].map((h, i) => (
+          <span key={h} style={{ height: `${(h / 32) * 100}%`, transform: `scaleY(${clamp(p * 1.4 - i * 0.08)})` }} />
+        ))}
+      </div>
+    );
+  }
+
+  if (id === "risk") {
+    /* the share that pulls its agents back, as lit cells out of twenty */
+    const lit = Math.max(value > 0 ? 1 : 0, Math.round(value / 5));
     return (
       <div className="stat__ratio" aria-hidden="true">
         {Array.from({ length: 20 }, (_, i) => (
-          <span key={i} className={i === 0 && p > 0.5 ? "is-on" : undefined} />
+          <span key={i} className={i < lit && p > 0.5 ? "is-on" : undefined} />
         ))}
       </div>
     );

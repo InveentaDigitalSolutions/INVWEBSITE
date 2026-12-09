@@ -201,25 +201,19 @@ button {
   padding-inline: var(--gutter);
 }
 
-/* Section kicker — mono label with a green dash spark (never green text) */
+/* Section kicker — the topic in plain words, introduced by the wordmark's own
+   spark: the square lime tittle of the "i". Sentence case, not shouting mono. */
 .eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font-family: var(--mono);
-  font-size: 0.68rem;
-  font-weight: 400;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
+  display: inline-block;
+  padding-left: 17px;
+  font-family: var(--display);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.005em;
+  text-transform: none;
+  color: var(--ink-dim);
   margin-bottom: 18px;
-}
-
-.eyebrow::before {
-  content: "";
-  width: 22px;
-  height: 1px;
-  background: var(--green);
+  background: linear-gradient(var(--green), var(--green)) 0 calc(100% - 0.42em) / 7px 7px no-repeat;
 }
 
 .on-light .eyebrow {
@@ -241,6 +235,24 @@ button {
   align-self: start;
   margin-bottom: 0;
   padding-top: 0.55em;
+}
+
+main { counter-reset: topic; }
+
+.section-head .eyebrow::before {
+  counter-increment: topic;
+  content: counter(topic, decimal-leading-zero);
+  display: block;
+  width: 7.5rem;
+  margin: 0 0 14px -17px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line-strong);
+  font-family: var(--display);
+  font-size: 2.6rem;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--ink);
 }
 
 .section-head h2 {

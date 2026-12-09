@@ -70,24 +70,13 @@ export default function FilmBackdrop() {
               const lit = LIT.has(i);
               return (
                 <g key={i}>
-                  {/* the accent contour emits: a blurred twin under the line */}
-                  {lit && (
-                    <path
-                      d={contour(i, LINES)}
-                      fill="none"
-                      stroke="var(--green)"
-                      strokeWidth="3"
-                      opacity="0.4"
-                      filter="url(#bd-glow)"
-                      vectorEffect="non-scaling-stroke"
-                    />
-                  )}
+                  {/* no emissive twin: a glowing line read as an AI cliché (2026-12-08) */}
                   <path
                     d={contour(i, LINES)}
                     fill="none"
-                    stroke={lit ? "var(--green)" : "currentColor"}
-                    strokeWidth={lit ? 1.5 : 1}
-                    opacity={lit ? 0.78 : 0.16 + (i / LINES) * 0.32}
+                    stroke="currentColor"
+                    strokeWidth={lit ? 1.2 : 1}
+                    opacity={(lit ? 0.3 : 0.1) + (i / LINES) * 0.2}
                     vectorEffect="non-scaling-stroke"
                   />
                 </g>

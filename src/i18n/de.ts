@@ -28,7 +28,7 @@ const de: SiteContent = {
       emphasis: "als eines handeln.",
     },
     integration: {
-      eyebrow: "Von fragmentiert zu orchestriert",
+      eyebrow: "Von fragmentiert zu autonom",
       fromLabel: "Was heute im Einsatz ist",
       fragmented: [
         "ERP",
@@ -39,13 +39,16 @@ const de: SiteContent = {
         "E-Mail",
         "Papierformulare",
       ],
+      fromNote: "Sieben Orte, von Hand abgetippt, keiner spricht mit dem anderen.",
+      record: "Eine verlässliche Datenbasis",
+      agents: "KI-Agenten auf jeder Stufe",
       hub: "KI / Agenten",
       layers: [
-        { label: "Optimiert", items: ["Überwachen", "Prognostizieren", "Entscheiden"] },
-        { label: "Automatisiert", items: ["Routen", "Freigeben", "Benachrichtigen"] },
-        { label: "Digitalisiert", items: ["Erfassen", "Modellieren", "Steuern"] },
+        { label: "Data Autonomy", items: ["Automatisieren", "Handeln", "Lernen"], note: "Routineschritte laufen von selbst, Agenten handeln nach Ihren Regeln — Menschen entscheiden nur die Ausnahmen." },
+        { label: "Intelligenz", items: ["Lesen", "Prognostizieren", "Empfehlen"], note: "KI liest, prognostiziert und empfiehlt — jede Entscheidung gestützt auf Ihre eigenen Daten." },
+        { label: "Gesteuert", items: ["Erfassen", "Verbinden", "Kontrollieren"], note: "Jedes System speist eine gesteuerte Datenbasis — nachvollziehbar, und nichts wird mehr von Hand abgetippt." },
       ],
-      caption: "Ein Prozess. Ein Datensatz. Agenten darüber.",
+      caption: "Eine Datenbasis. Ein Ablauf. Agenten auf jeder Stufe.",
     },
     shift: {
       eyebrow: "Der Wandel, in Zahlen",
@@ -65,8 +68,8 @@ const de: SiteContent = {
 
 
   shiftSection: {
-    eyebrow: "Der Wandel",
-    h2: "Ein gewaltiger Umbruch — und eine Fehlerquote, die dazu passt.",
+    eyebrow: "Der Horizont",
+    h2: "KI entwickelt sich schneller als die Abläufe, die sie nutzen sollen.",
     prev: "Zurück",
     next: "Weiter",
     panels: [
@@ -74,34 +77,41 @@ const de: SiteContent = {
         id: "wave",
         eyebrow: "Die Welle",
         prefix: "",
+        value: 60,
+        decimals: 0,
+        suffix: " %",
+        statement: "der Unternehmen werden bis 2029 die meisten Geschäftsprozesse KI-first betreiben — nach 13 % im Jahr 2026.",
+        note: "Quelle: IDC FutureScape 2027",
+      },
+      {
+        id: "pace",
+        eyebrow: "Das Tempo",
+        prefix: "",
+        value: 110,
+        decimals: 0,
+        suffix: " Tage",
+        statement: "genügen, bis sich die Länge der Arbeit verdoppelt, die KI selbstständig erledigen kann — mehrtägige Aufgaben bis 2027.",
+        note: "Quelle: METR, Q4 2026 Capability Update",
+      },
+      {
+        id: "scale",
+        eyebrow: "Die Größenordnung",
+        prefix: "",
+        value: 10,
+        decimals: 0,
+        suffix: " Mrd.",
+        statement: "autonome KI-Agenten werden bis 2030 im Einsatz sein — geschaffen von Menschen, Unternehmen und Behörden.",
+        note: "Quelle: Gartner, Strategic Predictions, 2026",
+      },
+      {
+        id: "risk",
+        eyebrow: "Das Risiko",
+        prefix: "",
         value: 40,
         decimals: 0,
-        suffix: "%",
-        statement:
-          "der Unternehmensanwendungen werden bis Ende 2026 KI-Agenten enthalten — heute sind es unter 5%.",
-        note: "Sechs von zehn Organisationen erwarten Agenten binnen zwei Jahren im Produktivbetrieb.",
-      },
-      {
-        id: "reality",
-        eyebrow: "Die Realität",
-        prefix: "",
-        value: 95,
-        decimals: 0,
-        suffix: "%",
-        statement:
-          "der KI-Pilotprojekte bringen keinen Ertrag. Es scheitert an der Umsetzung, nicht am Modell.",
-        note: "Die Nachfrage nach Menschen, die es umsetzen können, übersteigt das Angebot um das Dreifache.",
-      },
-      {
-        id: "stake",
-        eyebrow: "Worum es geht",
-        prefix: "US$",
-        value: 4.4,
-        decimals: 1,
-        suffix: " Billionen",
-        statement:
-          "jährlicher Wert aus generativer KI — für alle, die sie tatsächlich in den Produktivbetrieb bringen.",
-        note: "Das Modell ist nur die sichtbare Spitze. Über das Ergebnis entscheiden die Daten, die Governance und die Menschen darunter.",
+        suffix: " %",
+        statement: "der Unternehmen werden ihre KI-Agenten zurückstufen oder abschalten — weil Governance-Lücken erst nach Vorfällen im Betrieb sichtbar werden.",
+        note: "Quelle: Gartner, 2026",
       },
     ],
   },
@@ -293,6 +303,51 @@ const de: SiteContent = {
         "Plan-Ist-Sicht, sobald die Periode läuft",
       ],
     },
+    {
+      id: "documents",
+      icon: "scan",
+      image: "cap-documents",
+      title: "Document Intelligence",
+      short: "Formulare, Briefe und Scans gelesen, geprüft und bereit zur Verarbeitung.",
+      detail: "Aufträge, Rechnungen, Leistungsbeschreibungen und Weisungen, die noch als Scan, Fax oder PDF eintreffen, werden Feld für Feld gelesen, gegen die Regeln des jeweiligen Absenders geprüft und einer Sachbearbeitung mit der Originalseite daneben vorgelegt. Jeder Wert ist an die Zeile gebunden, aus der er stammt — übernommen wird nur, was das Dokument tatsächlich sagt, und geprüft wird nur, wo das System unsicher ist.",
+      experience: [
+        "Feldextraktion aus gescannten, gefaxten und digitalen Dokumenten",
+        "Jeder Wert auf seine Quellzeile zurückgeführt; unbelegte Werte gehen in die Prüfung",
+        "Regelprüfung je Absender und Vorlage, bevor etwas verarbeitet wird",
+        "Genauigkeit an einem Testset gemessen, nie geschätzt",
+        "Prüfansicht mit der Originalseite neben den extrahierten Feldern",
+      ],
+    },
+    {
+      id: "correspondence",
+      icon: "mail",
+      image: "cap-correspondence",
+      title: "Korrespondenz & Fallbearbeitung",
+      short: "Eingehende Kundenpost als Fälle sortiert, geroutet und mit freigegebenen Texten beantwortet.",
+      detail: "Schriftliche Anfragen von Kunden und Vermittlern werden gegen Ihr eigenes Regelwerk klassifiziert, dem zugehörigen Fall zugeordnet und auf den richtigen Weg gebracht — beantworten, Fall eröffnen, weiterleiten oder verwerfen. Einfache Anfragen erhalten einen Antwortentwurf aus Ihren freigegebenen Textbausteinen; komplexe kommen mit ähnlichen früheren Fällen und einem belegten Entwurf. Die Sachbearbeitung entscheidet, das System bereitet vor — und jede Korrektur verbessert die nächste Entscheidung.",
+      experience: [
+        "Klassifikation gegen das eigene Regelwerk der Organisation, mit Konfidenz und zitierter Regel",
+        "Anfragen zu Fällen gebündelt, Erinnerungen an den offenen Fall angehängt",
+        "Antworten aus freigegebenen Textbausteinen, freigegeben durch die Sachbearbeitung",
+        "Komplexe Fälle vorbereitet mit ähnlichen Präzedenzfällen und belegtem Entwurf",
+        "Korrekturen fließen zurück; Zeit und Verbrauch je Fall gemessen",
+      ],
+    },
+    {
+      id: "farm",
+      icon: "globe",
+      image: "cap-farm",
+      title: "Betriebsführung Landwirtschaft & Gärtnerei",
+      short: "Flächen, Kulturen und Exportaufträge in einem digitalen Modell des Betriebs.",
+      detail: "Ein digitales Modell des Anbaubetriebs — Häuser, Beete und Reihen, Sorten, Saisons und Qualitätsstufen — verbunden mit Produktion, Preisen und Exportaufträgen, sodass Planung, Verfügbarkeit und Versand aus demselben Datensatz lesen. Gebaut für Teams, die ebenso mit dem Smartphone auf dem Feld arbeiten wie am Schreibtisch.",
+      experience: [
+        "Digitale Karte von Häusern, Beeten und Reihen bis zur einzelnen Pflanzposition",
+        "Sortenkatalog mit Saisons, Qualitätsstufen und Preisen",
+        "Produktion, Verfügbarkeit und Exportaufträge auf einem Datenmodell",
+        "Mobile-first-App für Teams auf dem Feld",
+        "Kundenkatalog aus denselben Produktdaten gespeist",
+      ],
+    },
   ],
 
   stages: [
@@ -310,7 +365,7 @@ const de: SiteContent = {
       short: "Ein Modell über die Systeme, die Sie ohnehin betreiben. Nichts wird herausgerissen.",
       detail:
         "Ihre Systeme bleiben, wie sie sind. Wir ergänzen die Schicht, die sie eine Sprache sprechen lässt — ein Datenmodell, eine Zeitbasis, eine Wahrheit — damit ein Prozess über fünf Systeme hinweg endlich durchgängig sichtbar, messbar und steuerbar wird. Ab hier hört die Landschaft auf zu zersplittern und beginnt sich zu summieren.",
-      solutions: ["transport", "software", "approval", "pmi", "cost"],
+      solutions: ["transport", "software", "approval", "pmi", "cost", "farm"],
     },
     {
       id: "autonomize",
@@ -318,7 +373,7 @@ const de: SiteContent = {
       short: "Agenten, die entscheiden, handeln und das Ergebnis in den nächsten Durchlauf zurückgeben.",
       detail:
         "Sind die Daten sauber, verbunden und steuerbar, kann Software mehr als berichten. Agenten beobachten den Prozess, entscheiden innerhalb der Regeln, die sie bekommen, handeln und geben das Ergebnis zurück — sodass der nächste Durchlauf besser startet als der letzte. Dieser geschlossene Regelkreis macht aus einem System, das dokumentiert, einen Betrieb, der sich selbst verbessert.",
-      solutions: ["supplier", "monitoring", "telemetry", "planning"],
+      solutions: ["documents", "correspondence", "supplier", "monitoring", "telemetry", "planning"],
     },
   ],
 
@@ -381,6 +436,8 @@ const de: SiteContent = {
         "Agenten, zugeschnitten auf Unternehmensdaten und -prozesse",
         "Integrationen über Dokumentenablagen, Datenbanken und Cloud-Dienste",
         "Messbare Reduktion manuellen Aufwands",
+        "Dokumentenextraktion, jeder Wert bis zur Quellzeile belegt",
+        "Fallklassifikation gegen das eigene Regelwerk einer Organisation",
       ],
     },    {
       id: "cap-bi",
@@ -470,6 +527,8 @@ const de: SiteContent = {
         "Umgebungs-, Verbindungs- und Release-Governance",
         "Audit-Trails und Datenverarbeitungskontrollen",
         "Solution- und Umgebungsvariablen-Management",
+        "Automatisierte Regressionstests — jeder Fix vor dem Release erneut geprüft",
+        "KI-Modell je Aufgabe gewählt, Verbrauch und Genauigkeit je Aufgabe gemessen",
       ],
     },
   ],
@@ -520,20 +579,44 @@ const de: SiteContent = {
     {
       slug: "finance",
       image: "finance",
-      name: "Finanzen & Controlling",
-      body: "Controlling-, Reporting- und Kostentransparenz-Werkzeuge, die kaufmännischer Prüfung standhalten.",
-      intro:
-        "Controlling- und kaufmännische Teams brauchen Zahlen, die sie verteidigen können. Wir bauen die Werkzeuge für Kostentransparenz, Monitoring und Reporting, die Blackbox-Tabellen durch transparente, steuerbare Zahlen ersetzen.",
+      name: "Finanzen & Banken",
+      body: "Controlling, Reporting und Bankbetrieb, die kaufmännischer und regulatorischer Prüfung standhalten.",
+      intro: "Controlling-Teams brauchen Zahlen, die sie verteidigen können; der Bankbetrieb braucht jede Weisung korrekt und fristgerecht bearbeitet. Wir bauen die Werkzeuge für Kostentransparenz und Reporting, die Blackbox-Tabellen ersetzen — und die Dokumenten- und Korrespondenzsysteme, die Papier, Fax und manuelles Sortieren aus dem Backoffice holen.",
       challenges: [
         "Kostentransparenz und TCO im gesamten Unternehmen",
-        "Monatlicher Rückblick statt Live-Signale",
         "Tabellengebundene Blackbox-Berechnungen",
-        "Governance und Zugriff in der Prüfung",
+        "Weisungen, die noch per Post, Fax und E-Mail eintreffen",
+        "Hohe Mengen schriftlicher Anfragen, von Hand sortiert und beantwortet",
+        "Governance und Zugriff in regulatorischer Prüfung",
       ],
-      approach:
-        "Wir ersetzen die Blackbox-Tabelle durch dokumentierte, steuerbare Kosten- und Controlling-Modelle — jeder Treiber und jede Annahme explizit gemacht — und bringen sie über ein Reporting an die Oberfläche, das aus dem monatlichen Rückblick ein lebendiges, belastbares Signal macht.",
-      stat: { value: "0", label: "Zurückgelassene Blackbox-Tabellen" },
-      solutions: ["pmi", "monitoring", "cost", "project", "ticketing"],
+      approach: "Wir ersetzen die Blackbox-Tabelle durch dokumentierte, steuerbare Modelle und das manuelle Backoffice durch Systeme, die jede Weisung und Anfrage lesen, prüfen und routen — jede Entscheidung nachvollziehbar bis zu Quelle und Regel, jede Ausnahme bei den Menschen, die dafür verantwortlich sind.",
+      stat: { value: "100%", label: "Der extrahierten Werte bis zur Quelle belegt" },
+      solutions: ["documents", "correspondence", "monitoring", "cost", "pmi", "project"],
+      cases: [
+        {
+          title: "Depotübertragungen, vom Papier zur Verarbeitung",
+          context: "Eine Privatbank erhält Übertrags- und Orderweisungen per Post und Fax — jede Depotbank mit eigenem Formular und eigenen Pflichtfeldern.",
+          built: [
+            "Scans und Faxe Feld für Feld gelesen, jeder Wert an seine Quellzeile gebunden",
+            "Pflichtfelder und Regeln gegen die Vorlage der jeweiligen Bank geprüft",
+            "Prüf-App mit der Originalseite neben der extrahierten Weisung",
+            "Genauigkeit an einem Testset gemessen, bevor eine Zahl genannt wird",
+          ],
+          outcome: "Die Sachbearbeitung prüft Ausnahmen, statt jede Weisung abzutippen.",
+        },
+        {
+          title: "Schriftliche Kundenanfragen, als Fälle bearbeitet",
+          context: "Das Backoffice einer Bank erhält schriftliche Anfragen von Kunden und Vermittlern — Adressänderungen, Beschwerden, Aufträge, Fragen — heute von Hand sortiert und aus einer Bibliothek von Textbausteinen beantwortet.",
+          built: [
+            "Jede Anfrage gegen das eigene Regelwerk der Bank klassifiziert, mit Konfidenz und zitierter Regel",
+            "Anfragen zu Fällen gebündelt, Erinnerungen an den offenen Fall angehängt",
+            "Einfache Fälle in einem Schritt aus freigegebenen Textbausteinen beantwortet",
+            "Komplexe Fälle mit ähnlichen Präzedenzfällen und belegtem Entwurf vorbereitet",
+            "Zeit und Verbrauch je Fall erfasst",
+          ],
+          outcome: "Die Arbeitseinheit ist der Fall, nicht die E-Mail — und jede Entscheidung bleibt bei der Sachbearbeitung.",
+        },
+      ],
     },
     {
       slug: "manufacturing",
@@ -552,6 +635,36 @@ const de: SiteContent = {
         "Wir verbinden die Werkshalle mit dem Büro — mobile Prüfung und Qualitätserfassung, die Papier ersetzt und dieselben Modelle speist, die das Controlling treiben — und gestalten zuerst für Akzeptanz, damit die Menschen in der Halle das Werkzeug wirklich nutzen wollen.",
       stat: { value: "3×", label: "Schneller von Hallendaten zur Entscheidung" },
       solutions: ["quality", "project", "monitoring", "cost"],
+    },
+    {
+      slug: "agriculture",
+      image: "agriculture",
+      name: "Landwirtschaft & Agribusiness",
+      body: "Anbau, Verarbeitung und Export auf einem digitalen Datensatz — vom Feld bis zur Sendung.",
+      intro: "Agrarbetriebe leben von Saisons, lebendem Bestand und engen Exportfenstern — und zu oft von Tabellen und Nachrichten. Wir bauen das digitale Modell des Betriebs, sodass Planung, Verfügbarkeit und Versand aus demselben Datensatz lesen, auf dem Feld wie im Büro.",
+      challenges: [
+        "Produktion auf Papier, in Tabellen und im Chat erfasst",
+        "Verfügbarkeit, die der Vertrieb nicht rechtzeitig sieht",
+        "Exportaufträge, Qualitätsstufen und Dokumente von Hand bearbeitet",
+        "Teams auf dem Feld mit Smartphone, nicht am Schreibtisch",
+      ],
+      approach: "Wir bilden den Betrieb ab, wie er physisch ist — jedes Haus, jedes Beet, jede Reihe —, binden Produktion und Sortierung daran und bauen Auftrags- und Exportablauf auf denselben Daten, mit einer Mobile-first-App für die Menschen auf dem Feld.",
+      stat: { value: "1", label: "Datensatz von der Pflanzung bis zur Exportsendung" },
+      solutions: ["farm", "planning", "monitoring", "telemetry", "documents"],
+      cases: [
+        {
+          title: "Eine digitale Gärtnerei für einen Exportbetrieb",
+          context: "Eine Zierpflanzengärtnerei, die Stecklinge exportiert, führte Produktion, Preise und Aufträge über Tabellen und Nachrichten.",
+          built: [
+            "Digitales Modell jedes Schattenhauses, Beets und jeder Pfostenreihe, mit 3D-Ansicht",
+            "Sortenkatalog mit Saisons, Qualitätsstufen und Preisen",
+            "Produktion, Buchhaltung und Exportaufträge auf einem Datenmodell",
+            "Mobile-first-App für das Team auf dem Feld",
+            "Kundenwebsite, deren Katalog aus denselben Produktdaten gespeist wird",
+          ],
+          outcome: "Ein Datensatz, vom Beet bis zum Käufer.",
+        },
+      ],
     },
   ],
 
@@ -582,7 +695,7 @@ const de: SiteContent = {
     eyebrow: "Über uns",
     h2: "Ein Partner für den ganzen Build.",
     p1: "Inveenta ist eine erfahrene Engineering-Praxis, die Lösungsarchitektur, praktische Entwicklung und Business-Analyse an einem Ort vereint — wer die Discovery führt, schreibt auch den Code. Wir konzipieren Systeme, die echter Datenmenge und echter Prüfung standhalten, und bleiben nah dran, während sie wachsen.",
-    p2: "Die Umsetzung ist für regulierte Enterprise-Umgebungen gebaut — Automotive, Logistik und Finanzen — und bleibt in einer Hand, von der ersten Frage bis zur finalen Übergabe.",
+    p2: "Die Umsetzung ist für regulierte Enterprise-Umgebungen gebaut — Automotive, Logistik, Finanzen und Banken — sowie für die Landwirtschaft, und bleibt in einer Hand, von der ersten Frage bis zur finalen Übergabe.",
     points: [
       "Architektur, Entwicklung und Analyse in einem Team",
       "Gebaut für regulierte Umsetzung auf Enterprise-Niveau",
@@ -600,7 +713,7 @@ const de: SiteContent = {
       {
         step: "01",
         title: "Discovery",
-        body: "Strukturierte Sessions mit fachlichen und technischen Stakeholdern, um Scope, Datenquellen und Erfolgskriterien festzuzurren — bevor wir uns auf eine Architektur festlegen.",
+        body: "Strukturierte Sessions mit fachlichen und technischen Stakeholdern, um Scope, Datenquellen und Erfolgskriterien festzuzurren — bevor wir uns auf eine Architektur festlegen. Wo es hilft, gehen wir den Standort gemeinsam ab und machen aus der Begehung einen operativen Zwilling — Prozesse, Wertströme und Schmerzpunkte auf einer Karte, abgestimmt, bevor der Bau beginnt.",
       },
       {
         step: "02",
@@ -743,6 +856,10 @@ const de: SiteContent = {
     note: "Alle Lösungen ansehen",
     seeAll: "Alle Lösungen ansehen",
     tellUs: "sagen Sie uns, was Sie lösen möchten",
+    casesEyebrow: "Ausgewählte Arbeiten",
+    casesH2: "Was wir in {name} gebaut haben.",
+    casesBuilt: "Was wir gebaut haben",
+    casesNote: "Kunden werden nicht genannt. Details besprechen wir gern im Gespräch.",
   },
 
   seo: {

@@ -5,6 +5,7 @@ import { useReveal } from "../useReveal";
 import CardGrid from "./CardGrid";
 import Icon from "./Icon";
 import Seo from "./Seo";
+import IndustryCases from "./IndustryCases";
 import { asset } from "../asset";
 
 export default function IndustryPage() {
@@ -93,6 +94,8 @@ export default function IndustryPage() {
           </div>
         </div>
       </section>
+
+      {industry.cases?.length ? <IndustryCases industry={industry} /> : null}
 
       {/* Related solutions */}
       <section className="section solutions" id="solutions">

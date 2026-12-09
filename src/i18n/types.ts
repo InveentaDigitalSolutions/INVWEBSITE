@@ -22,6 +22,8 @@ export type Industry = {
   approach: string;
   stat: { value: string; label: string };
   solutions: string[]; // references Offering.id values
+  /* Anonymous delivered work. Never a client name. */
+  cases?: { title: string; context: string; built: string[]; outcome: string }[];
 };
 
 export type Tech = { name: string; logo: string };
@@ -61,7 +63,7 @@ export type SiteContent = {
       decimals: number;
       suffix: string;
       statement: string;
-      note: string;
+      note: string; // the source, shown under the figure
     }[];
   };
 
@@ -77,8 +79,11 @@ export type SiteContent = {
       eyebrow: string;
       fromLabel: string;
       fragmented: string[];
+      fromNote: string;
+      record: string;
+      agents: string;
       hub: string;
-      layers: { label: string; items: string[] }[];
+      layers: { label: string; items: string[]; note: string }[];
       caption: string;
     };
     shift: {
@@ -164,6 +169,10 @@ export type SiteContent = {
     note: string;
     seeAll: string;
     tellUs: string;
+    casesEyebrow: string;
+    casesH2: string; // includes {name}
+    casesBuilt: string;
+    casesNote: string;
   };
 
   seo: {
